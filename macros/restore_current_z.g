@@ -1,0 +1,1 @@
+M906 Z1200      ; restore Z motors current to 100%

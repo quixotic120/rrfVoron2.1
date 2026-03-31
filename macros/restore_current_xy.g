@@ -1,0 +1,1 @@
+M906 X1400 Y1400 ; restore AB current to 100%
